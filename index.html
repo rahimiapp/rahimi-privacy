@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#075A2A">
+    <meta name="description" content="سیاست حفظ حریم خصوصی اپلیکیشن رحیمی">
+    <title>سیاست حفظ حریم خصوصی | رحیمی</title>
+
+    <style>
+        :root {
+            --primary: #075A2A;
+            --primary-soft: #2E7D46;
+            --secondary: #B8953E;
+            --secondary-soft: #D1B66A;
+            --background: #F6F8F5;
+            --surface: #FFFFFF;
+            --text: #29372D;
+            --text-muted: #69766C;
+            --border: #E7ECE7;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 2;
+            direction: rtl;
+            font-size: 14px;
+        }
+
+        .header {
+            background: linear-gradient(
+                135deg,
+                var(--primary),
+                var(--primary-soft)
+            );
+            color: #FFFFFF;
+            padding: 65px 20px 75px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before,
+        .header::after {
+            content: "";
+            position: absolute;
+            border: 1px solid rgba(255,255,255,0.10);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .header::before {
+            width: 260px;
+            height: 260px;
+            top: -150px;
+            right: -60px;
+        }
+
+        .header::after {
+            width: 200px;
+            height: 200px;
+            bottom: -140px;
+            left: -40px;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .brand-mark {
+            width: 58px;
+            height: 58px;
+            margin: 0 auto 18px;
+            border: 1px solid rgba(209,182,106,0.7);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary-soft);
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .header h1 {
+            font-size: 27px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            color: rgba(255,255,255,0.82);
+            font-size: 14px;
+        }
+
+        .header-line {
+            width: 45px;
+            height: 3px;
+            background: var(--secondary-soft);
+            border-radius: 10px;
+            margin: 22px auto 0;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: -30px auto 50px;
+            padding: 0 18px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .content {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 38px;
+            box-shadow: 0 8px 35px rgba(20, 50, 30, 0.045);
+        }
+
+        .updated {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #F2F6EF;
+            color: var(--primary);
+            padding: 7px 13px;
+            border-radius: 8px;
+            font-size: 12px;
+            margin-bottom: 24px;
+        }
+
+        .updated-dot {
+            width: 7px;
+            height: 7px;
+            background: var(--secondary);
+            border-radius: 50%;
+        }
+
+        .intro {
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            line-height: 2.2;
+        }
+
+        h2 {
+            font-size: 18px;
+            color: var(--primary);
+            margin: 34px 0 14px;
+            padding-right: 13px;
+            border-right: 3px solid var(--secondary);
+            font-weight: 700;
+        }
+
+        h3 {
+            font-size: 15px;
+            color: var(--primary-soft);
+            margin: 20px 0 10px;
+            font-weight: 700;
+        }
+
+        p {
+            margin-bottom: 12px;
+        }
+
+        ul {
+            padding-right: 24px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            padding-right: 3px;
+            margin-bottom: 8px;
+            color: var(--text-muted);
+            line-height: 2;
+        }
+
+        li::marker {
+            color: var(--secondary);
+        }
+
+        strong {
+            color: var(--text);
+            font-weight: 700;
+        }
+
+        .highlight {
+            background: #F7F8F3;
+            border: 1px solid #ECEEE4;
+            border-radius: 12px;
+            padding: 18px 20px;
+            margin: 16px 0;
+        }
+
+        .contact {
+            background: #F3F7F1;
+            border: 1px solid #E3EBDF;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 16px;
+        }
+
+        .contact-label {
+            color: var(--text-muted);
+            font-size: 12px;
+            margin-bottom: 4px;
+        }
+
+        .contact a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 700;
+            direction: ltr;
+            display: inline-block;
+        }
+
+        .contact a:hover {
+            color: var(--secondary);
+        }
+
+        .divider {
+            height: 1px;
+            background: var(--border);
+            margin: 30px 0;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 0 20px 35px;
+            color: #89948A;
+            font-size: 12px;
+        }
+
+        .footer span {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                font-size: 13px;
+            }
+
+            .header {
+                padding: 48px 18px 62px;
+            }
+
+            .header h1 {
+                font-size: 22px;
+            }
+
+            .brand-mark {
+                width: 52px;
+                height: 52px;
+                border-radius: 15px;
+                font-size: 22px;
+            }
+
+            .container {
+                padding: 0 12px;
+                margin-top: -25px;
+            }
+
+            .content {
+                padding: 25px 19px;
+                border-radius: 14px;
+            }
+
+            h2 {
+                font-size: 16px;
+                margin-top: 29px;
+            }
+
+            h3 {
+                font-size: 14px;
+            }
+
+            .intro {
+                line-height: 2.1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="brand-mark">R</div>
+            <h1>سیاست حفظ حریم خصوصی</h1>
+            <p>اپلیکیشن رحیمی</p>
+            <div class="header-line"></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="content">
+
+            <div class="updated">
+                <span class="updated-dot"></span>
+                آخرین به‌روزرسانی: 1404/02/16
+            </div>
+
+            <p class="intro">
+                اپلیکیشن <strong>رحیمی</strong> متعهد به حفظ حریم خصوصی
+                کاربران خود می‌باشد. این سند نحوه جمع‌آوری، استفاده،
+                ذخیره‌سازی و محافظت از اطلاعات شخصی شما را توضیح می‌دهد.
+            </p>
+
+            <h2>۱. اطلاعاتی که جمع‌آوری می‌شود</h2>
+
+            <h3>الف) اطلاعاتی که شما ارائه می‌دهید:</h3>
+            <ul>
+                <li>نام و نام پدر</li>
+                <li>ولایت و شهر محل سکونت</li>
+                <li>شماره تماس</li>
+                <li>اطلاعات کارت بانکی (تنها برای انجام تراکنش‌های مالی درخواستی شما)</li>
+                <li>شماره و عکس تذکره یا کارت شناسایی</li>
+                <li>عکس چهره (برای تأیید هویت)</li>
+                <li>اطلاعات مربوط به تراکنش‌های مالی و موجودی حساب</li>
+            </ul>
+
+            <h3>ب) اطلاعاتی که به‌طور خودکار جمع‌آوری می‌شود:</h3>
+            <ul>
+                <li>
+                    <strong>شناسه دستگاه (Device ID):</strong>
+                    برای جلوگیری از ورود همزمان چند کاربر از یک دستگاه
+                    و افزایش امنیت حساب شما.
+                </li>
+                <li>
+                    <strong>اطلاعات فنی دستگاه:</strong>
+                    شامل نوع دستگاه، سیستم عامل و نسخه اپلیکیشن
+                    برای ارائه عملکرد بهتر و عیب‌یابی.
+                </li>
+                <li>
+                    <strong>لاگ‌های استفاده:</strong>
+                    اطلاعات مربوط به عملکرد اپلیکیشن و خطاها
+                    (بدون محتوای شخصی شما).
+                </li>
+            </ul>
+
+            <h2>۲. نحوه استفاده از اطلاعات</h2>
+            <p>اطلاعات شما صرفاً برای اهداف زیر استفاده می‌شود:</p>
+            <ul>
+                <li>ایجاد و مدیریت حساب کاربری شما</li>
+                <li>تأیید هویت و جلوگیری از تقلب</li>
+                <li>ارائه خدمات فروش، شارژ، حواله پول و سایر خدمات درخواستی</li>
+                <li>ارتباط با شما در مورد حساب یا خدمات شما</li>
+                <li>بهبود کیفیت اپلیکیشن و تجربه کاربری</li>
+                <li>انجام تعهدات قانونی</li>
+            </ul>
+
+            <h2>۳. ذخیره‌سازی و امنیت اطلاعات</h2>
+            <p>
+                تمامی اطلاعات شما در <strong>سرورهای امن تحت کنترل ما</strong>
+                ذخیره می‌شود. ما از اقدامات فنی و سازمانی مناسب برای محافظت
+                از اطلاعات شما در برابر دسترسی غیرمجاز، تغییر، افشا یا نابودی
+                استفاده می‌کنیم.
+            </p>
+
+            <h2>۴. اشتراک‌گذاری اطلاعات</h2>
+
+            <div class="highlight">
+                <strong>
+                    ما اطلاعات شخصی شما را با هیچ شخص یا شرکت ثالثی
+                    به‌فروش نمی‌رسانیم، معامله نمی‌کنیم یا به‌طور عمومی
+                    منتشر نمی‌کنیم.
+                </strong>
+            </div>
+
+            <p>اطلاعات شما تنها در موارد زیر ممکن است افشا شود:</p>
+            <ul>
+                <li>
+                    هنگامی که ما به‌طور معقول معتقدیم که افشای اطلاعات
+                    برای رعایت قانون، مقررات، فرآیند قانونی یا درخواست
+                    مقامات دولتی لازم است.
+                </li>
+                <li>
+                    برای اجرای شرایط خدمات ما، از جمله بررسی نقض احتمالی آن.
+                </li>
+                <li>
+                    برای کشف، پیشگیری یا رسیدگی به تقلب،
+                    مشکلات امنیتی یا فنی.
+                </li>
+            </ul>
+
+            <h2>۵. حقوق شما</h2>
+            <p>شما به‌عنوان کاربر، حقوق زیر را دارید:</p>
+            <ul>
+                <li>
+                    <strong>دسترسی:</strong>
+                    حق درخواست کپی از اطلاعات شخصی شما.
+                </li>
+                <li>
+                    <strong>تصحیح:</strong>
+                    حق به‌روزرسانی یا اصلاح اطلاعات نادرست.
+                </li>
+                <li>
+                    <strong>حذف:</strong>
+                    حق درخواست حذف حساب کاربری و اطلاعات شخصی شما
+                    (مطابق با قوانین نگهداری سوابق).
+                </li>
+                <li>
+                    <strong>اعتراض:</strong>
+                    حق اعتراض به پردازش اطلاعات شما در موارد خاص.
+                </li>
+            </ul>
+            <p>
+                برای اعمال این حقوق، لطفاً از طریق ایمیل با ما تماس بگیرید.
+            </p>
+
+            <h2>۶. حفظ داده</h2>
+            <p>
+                ما اطلاعات شما را تنها تا زمانی که برای اهداف ذکر شده
+                در این سیاست ضروری است، یا تا زمانی که قانوناً ملزم باشیم،
+                نگهداری می‌کنیم.
+            </p>
+
+            <h2>۷. حریم خصوصی کودکان</h2>
+            <p>
+                این اپلیکیشن برای افراد زیر ۱۳ سال طراحی نشده است و ما
+                عمداً اطلاعات شخصی کودکان را جمع‌آوری نمی‌کنیم.
+            </p>
+
+            <h2>۸. تغییرات در این سیاست</h2>
+            <p>
+                ما ممکن است این سیاست حریم خصوصی را به‌مرور زمان به‌روزرسانی
+                کنیم. در صورت ایجاد تغییرات مهم، از طریق اپلیکیشن یا ایمیل
+                به شما اطلاع‌رسانی خواهیم کرد. ادامه استفاده از اپلیکیشن
+                پس از به‌روزرسانی به معنای پذیرش تغییرات است.
+            </p>
+
+            <h2>۹. تماس با ما</h2>
+            <p>
+                اگر سؤال یا نظری درباره این سیاست حفظ حریم خصوصی دارید
+                یا می‌خواهید حقوق خود را اعمال کنید، لطفاً با ما تماس بگیرید:
+            </p>
+
+            <div class="contact">
+                <div class="contact-label">ایمیل پشتیبانی</div>
+                <a href="mailto:rahimiapp3632@gmail.com">
+                    rahimiapp3632@gmail.com
+                </a>
+            </div>
+
+            <div class="divider"></div>
+
+            <p style="font-size: 12px; color: #89948A;">
+                این سند به زبان فارسی تهیه شده و در صورت وجود اختلاف
+                بین ترجمه‌های مختلف، متن فارسی مقدم است.
+            </p>
+
+        </article>
+    </main>
+
+    <footer class="footer">
+        © تمامی حقوق محفوظ است.
+        <span>رحیمی</span>
+    </footer>
+
+</body>
+</html>
